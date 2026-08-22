@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FocusFlow - Pomodoro Timer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Decoration -->
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            🍅 <span>FocusFlow</span>
+        </div>
+
+        <button id="themeBtn" class="theme-btn">
+            🌙
+        </button>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <p class="small-heading">FOCUS • WORK • ACHIEVE</p>
+
+            <h1>
+                Stay Focused.<br>
+                <span>Get Things Done.</span>
+            </h1>
+
+            <p class="description">
+                Use the Pomodoro technique to work smarter,
+                stay focused and take meaningful breaks.
+            </p>
+
+        </section>
+
+
+        <!-- Timer Card -->
+        <section class="timer-card">
+
+            <!-- Timer Modes -->
+            <div class="modes">
+
+                <button
+                    class="mode-btn active"
+                    data-mode="work">
+                    Focus
+                </button>
+
+                <button
+                    class="mode-btn"
+                    data-mode="short">
+                    Short Break
+                </button>
+
+                <button
+                    class="mode-btn"
+                    data-mode="long">
+                    Long Break
+                </button>
+
+            </div>
+
+
+            <!-- Timer Circle -->
+            <div class="timer-circle">
+
+                <div class="timer-content">
+
+                    <div id="modeLabel">
+                        FOCUS TIME
+                    </div>
+
+                    <div id="timer">
+                        25:00
+                    </div>
+
+                    <div id="sessionText">
+                        Ready to focus?
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Controls -->
+            <div class="controls">
+
+                <button
+                    id="resetBtn"
+                    class="control-btn secondary">
+                    ↻
+                </button>
+
+                <button
+                    id="startBtn"
+                    class="start-btn">
+                    ▶ Start
+                </button>
+
+                <button
+                    id="skipBtn"
+                    class="control-btn secondary">
+                    ⏭
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🍅
+                </div>
+
+                <div>
+                    <h3 id="sessionCount">0</h3>
+                    <p>Sessions</p>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    ⏱️
+                </div>
+
+                <div>
+                    <h3 id="focusMinutes">0</h3>
+                    <p>Focus Minutes</p>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🔥
+                </div>
+
+                <div>
+                    <h3 id="streakCount">0</h3>
+                    <p>Current Streak</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tips -->
+        <section class="tips">
+
+            <div class="tip-icon">
+                💡
+            </div>
+
+            <div>
+
+                <h3>Focus Tip</h3>
+
+                <p id="tipText">
+                    Put your phone away and focus on one task at a time.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Made with ❤️ for better productivity
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
